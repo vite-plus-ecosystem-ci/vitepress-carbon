@@ -80,7 +80,7 @@
       "svgo": "^4.1.0",
       "typescript": "$typescript",
       "ws": "^8.21.0",
-      "vite@*": "npm:@voidzero-dev/vite-plus-core@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91"
+      "vite@*": "npm:@voidzero-dev/vite-plus-core@0.0.0-commit.660affa53ce654d80433532ab9db25b11ada150f"
     },
     "peerDependencyRules": {
       "allowAny": [
